@@ -60,15 +60,15 @@ fun HeaderSection() {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-//        Image(
-//            painter = painterResource(id = R.drawable.android_logo),
-//            contentDescription = "Logotipo de Android",
-//            modifier = Modifier
-//                .size(100.dp)
-//                .clip(CircleShape)
-//                .background(Color(0xFF3DDC84)), // Verde Android
-//            contentScale = ContentScale.Crop
-//        )
+        Image(
+            painter = painterResource(id = R.drawable.android_logo),
+            contentDescription = "Logotipo de Android",
+            modifier = Modifier
+                .size(100.dp)
+                .clip(CircleShape)
+                .background(Color(0xFF3DDC84)), // Verde Android
+            contentScale = ContentScale.Crop
+        )
         Spacer(modifier = Modifier.height(16.dp))
         Text(
             text = "Andrei Iulian Lazar",
